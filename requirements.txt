@@ -1,0 +1,2 @@
+streamlitstreamlit
+streamlit-autorefresh
